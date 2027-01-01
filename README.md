@@ -27,11 +27,11 @@ Each dimension has its own `min` / `max` bounds; the highest placeable Y is `max
 ## 安装
 
 1. 备份整个服务端和世界目录。
-2. 下载 [Caelum-1.0.0.zip](https://github.com/Caesar1486/Caelum/releases/latest)，解压得到 `endstone_caelum-1.0.0-py3-none-any.whl`。
+2. 下载 [Caelum-1.1.0.zip](https://github.com/Caesar1486/Caelum/releases/latest)，解压得到 `endstone_caelum-1.1.0-py3-none-any.whl`。
 3. 在 Endstone 使用的 Python 环境中安装，然后重启服务端：
 
 ```bash
-pip install endstone_caelum-1.0.0-py3-none-any.whl
+pip install endstone_caelum-1.1.0-py3-none-any.whl
 ```
 
 首次启动会生成 `plugins/caelum/config.json` 和 `plugins/caelum/config.last-good.json`。修改配置后重启，或在游戏内执行 `/caelum reload`。
@@ -107,11 +107,14 @@ pip install endstone_caelum-1.0.0-py3-none-any.whl
 
 ## 更新记录
 
-### 1.0.0
+### 1.1.0
 1. 支持主世界、下界、末地分别配置最低与最高 Y。
 2. 单维度对齐后总高度上限 4096 格，配置超限整份回退 `config.last-good.json`。
 3. 支持越界玩家位置钳制。
 4. 支持 BDS 1.26.0–1.26.71 与 Endstone 0.11.0–0.11.18，启动时自动识别内存布局。
+
+### 1.0.0
+1. 初始版本，支持 BDS 1.26.65 与 Endstone 0.11.16。
 
 ## 已知限制
 
