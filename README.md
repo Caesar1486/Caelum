@@ -103,7 +103,7 @@ pip install endstone_caelum-1.0.0-py3-none-any.whl
 | `/caelum reload` | 重新读取配置并应用，配置非法时整份回退 |
 | `/caelum reset` | 将各维度当前高度恢复为原版值，不修改配置文件 |
 
-别名 `/caelum`，权限 `caelum.command.caelum`（默认 OP）。`/caelum reload` 不重建已加载区块，完整生效需要重启服务端。
+别名 `/ce`，权限 `caelum.command.caelum`（默认 OP）。`/caelum reload` 不重建已加载区块，完整生效需要重启服务端。
 
 ## 更新记录
 
