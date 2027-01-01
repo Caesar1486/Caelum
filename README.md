@@ -6,7 +6,7 @@ Caelum 是 Endstone 的三维度世界高度插件，主世界、下界、末地
 
 **Caelum — per-dimension min/max Y for Endstone.**
 
-Each dimension has its own `min` / `max` bounds; the highest placeable Y is `max - 1`. Input range is -32768..32767 with 16-block inward alignment and a 4096-block total height cap per dimension. Invalid configs are rejected as a whole and rolled back to the last known good config.
+Each dimension has its own `min` / `max` bounds; the highest placeable Y is `max - 1`. Input range is -32768..32767 with 16-block inward alignment and a 4096-block total height cap per dimension. Invalid configs are rejected as a whole and rolled back to the last known good config. Supports Bedrock Dedicated Server 1.26.0–1.26.71 with Endstone 0.11.0–0.11.18; the plugin detects the current server memory layout at startup.
 
 [![版本](https://img.shields.io/github/v/release/Caesar1486/Caelum?color=007ec6)](https://github.com/Caesar1486/Caelum/releases/latest)
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Endstone-2563eb)](https://github.com/EndstoneMC/endstone)
@@ -19,8 +19,8 @@ Each dimension has its own `min` / `max` bounds; the highest placeable Y is `max
 
 | 项 | 要求 |
 | --- | --- |
-| 服务端 | Bedrock Dedicated Server 1.26.65（Linux x64） |
-| 插件平台 | Endstone 0.11.16 |
+| 服务端 | Bedrock Dedicated Server 1.26.0–1.26.71（Linux x64） |
+| 插件平台 | Endstone 0.11.0–0.11.18 |
 | Python | 3.12（随 Endstone 环境） |
 | 前置 | 无 |
 
@@ -35,6 +35,8 @@ pip install endstone_caelum-1.0.0-py3-none-any.whl
 ```
 
 首次启动会生成 `plugins/caelum/config.json` 和 `plugins/caelum/config.last-good.json`。修改配置后重启，或在游戏内执行 `/caelum reload`。
+
+插件启动时会识别当前 BDS 的 Dimension / BlockSource 布局，1.26 全部正式协议版本（924、944、975、1001、2168、2169、2193、2225、2259）及期间维护版本使用同一份安装包。
 
 ## 配置
 
@@ -109,10 +111,11 @@ pip install endstone_caelum-1.0.0-py3-none-any.whl
 1. 支持主世界、下界、末地分别配置最低与最高 Y。
 2. 单维度对齐后总高度上限 4096 格，配置超限整份回退 `config.last-good.json`。
 3. 支持越界玩家位置钳制。
+4. 支持 BDS 1.26.0–1.26.71 与 Endstone 0.11.0–0.11.18，启动时自动识别内存布局。
 
 ## 已知限制
 
-- 仅支持 BDS 1.26.65（Linux x64）与 Endstone 0.11.16。
+- 仅支持 BDS 1.26 系列（Linux x64）与 Endstone 0.11 系列。
 - 单维度总高度上限 4096 格。
 - 超出原版客户端范围的高度需要客户端能够识别自定义高度，原版客户端可能无法显示或连接。
 - 只修改高度范围，不生成额外地形；扩展区域是空气。
