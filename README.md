@@ -9,7 +9,7 @@ Caelum 是 Endstone 的三维度世界高度插件，主世界、下界、末地
 Each dimension has its own `min` / `max` bounds; the highest placeable Y is `max - 1`. Input range is -32768..32767 with 16-block inward alignment and a 4096-block total height cap per dimension. Invalid configs are rejected as a whole and rolled back to the last known good config. Supports Bedrock Dedicated Server 1.26.0–1.26.71 with Endstone 0.11.0–0.11.18; the plugin detects the current server memory layout at startup.
 
 [![版本](https://img.shields.io/github/v/release/Caesar1486/Caelum?color=007ec6)](https://github.com/Caesar1486/Caelum/releases/latest)
-[![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Endstone-2563eb)](https://github.com/EndstoneMC/endstone)
+[![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Endstone%200.11.x-10b981)](https://github.com/EndstoneMC/endstone/releases)
 [![维度](https://img.shields.io/badge/%E7%BB%B4%E5%BA%A6-%E4%B8%BB%E4%B8%96%E7%95%8C%20%2F%20%E4%B8%8B%E7%95%8C%20%2F%20%E6%9C%AB%E5%9C%B0-7c3aed)](https://github.com/Caesar1486/Caelum/blob/main/README.md)
 [![高度](https://img.shields.io/badge/%E9%AB%98%E5%BA%A6-%E4%B8%8A%E4%B8%8B%E9%99%90%E7%8B%AC%E7%AB%8B%E9%85%8D%E7%BD%AE-8b5cf6)](https://github.com/Caesar1486/Caelum/blob/main/README.md)
 [![范围](https://img.shields.io/badge/%E8%8C%83%E5%9B%B4-4096%20%E6%A0%BC%E5%86%85-dc2626)](https://github.com/Caesar1486/Caelum/blob/main/README.md)
